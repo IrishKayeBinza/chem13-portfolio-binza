@@ -1,0 +1,26 @@
+AI USE DISCLOSURE
+CHEM 13 - Asynchronous Activity No. 3: Name It, Draw It
+Name: Binza, Irish Kaye O.
+BSChE-2A
+
+TOOLS USED
+
+1. The Alkane (naming tool)
+   Used to build the Part B structures, to check my Part A names, and to
+   back-check my Part B drawings, as the activity requires.
+   Citation: The Alkane. (n.d.). The Alkane: IUPAC name generator [Web
+   application]. Retrieved [Month Day, Year], from https://thealkane.com/
+
+2. Claude (AI assistant by Anthropic)
+   Used for:
+   - Checking my answers and explaining mistakes.
+   - Designing the card layout (editable slide templates for Canva).
+   - Step-by-step help with organizing and uploading to GitHub.
+
+MY OWN WORK
+- I reviewed every name and structure, rewrote the reasoning in my own
+words, rebuilt the structures in The Alkane, and recorded the checks and
+screenshots myself. I take responsibility for the correctness of every
+card.
+
+No other AI or naming tools were used.
