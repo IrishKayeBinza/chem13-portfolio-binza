@@ -1,0 +1,52 @@
+AI USE AND SOFTWARE DISCLOSURE
+CHEM 13 - Organic Chemistry (Lecture)
+Asynchronous Activity No. 4 - Build It, Read It
+
+Name: Irish Kaye O. Binza
+Year/Program: BSChE-2A
+Date: 12/09/26
+
+1. SOFTWARE USED FOR THE SUBMITTED ANALYSIS
+- DOE Workbench (Version 1.1) - used for building all four designs (random seed 1),
+  entering data, effects, ANOVA, diagnostics, Box-Cox, model graphs, equations,
+  and the report PDFs.
+  Citation: Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML
+  application]. Course software for CHEM 13 - Organic Chemistry (Lecture),
+  Bicol University.
+- Microsoft PowerPoint [or Canva / Google Slides - keep the one you used] - used to
+  lay out the case sheets and export the portfolio PDF.
+- Calculator / Excel - used to check my hand calculations (cell means, effects,
+  curvature difference, R^2 check, activation energy).
+
+2. AI TOOL USED
+- Claude (Anthropic) - used as learning support. I used it for:
+  a) step-by-step guidance on how to use the assignment, the data pack and
+     DOE Workbench (building designs, pasting data in standard order, saving
+     projects and reports, GitHub folder structure and submission steps);
+  b) explanations of statistical ideas (for example R-squared, adjusted and
+     predicted R-squared, adequate precision, curvature, Lenth's method,
+     Box-Cox, lack of fit);
+  c) checking my own hand calculations and my reading of DOE Workbench output
+     (for example cell averages and effects, data-entry checks, and spotting
+     a scrambled data paste in Case 2);
+  d) feedback on the layout and wording of my case sheets, and on mistakes such
+     as leftover Case 1 content on the Case 2 sheet;
+  e) a blank PowerPoint template for the case-sheet layout and for the Case 2
+     comparison page (no case data or conclusions in the template).
+  The numbers, effect selections, diagnostics, equations and explanations on my
+  sheets come from my own DOE Workbench runs and my own hand work. The
+  conclusions and chemistry explanations are written in my own words.
+
+3. WHAT I DID NOT DO
+- I did not use another DOE program (Design-Expert, Minitab, JMP, R, etc.) in
+  place of DOE Workbench for the submitted analysis.
+- I did not paste an AI tool's or DOE Workbench's interpretation text as my
+  conclusion.
+- I did not upload DOE_Workbench.html or my signed terms-of-use form to the
+  repository.
+
+I remain responsible for the correctness of every number, model and explanation
+in this portfolio.
+
+Signature / name: Irish Kaye O. Binza
+		  BSChE-2A
